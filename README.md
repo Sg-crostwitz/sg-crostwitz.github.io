@@ -1,2 +1,3 @@
-# seite-neu
-Mannschaftsseite der SG Crostwitz
+# SG Crostwitz
+
+Mannschaftsseite. Alle Rechte vorbehalten.
